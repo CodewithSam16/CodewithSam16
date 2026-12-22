@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070A13"/>
+      <stop offset="1" stop-color="#0E1328"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A78BFA;#F472B6;#22D3EE" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#A78BFA">
+        <animate attributeName="stop-color" values="#A78BFA;#F472B6;#22D3EE;#A78BFA" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="g1"><stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".55"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g3"><stop offset="0" stop-color="#F472B6" stop-opacity=".4"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="400" fill="url(#fade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="400" rx="24"/></clipPath>
+    <clipPath id="c0"><rect x="88" y="232" height="44" width="0"><animate attributeName="width" begin="0s" dur="16s" repeatCount="indefinite" values="0;349;349;0;0" keyTimes="0;0.075;0.200;0.237;1"/></rect></clipPath>
+    <clipPath id="c1"><rect x="88" y="232" height="44" width="0"><animate attributeName="width" begin="4s" dur="16s" repeatCount="indefinite" values="0;240;240;0;0" keyTimes="0;0.075;0.200;0.237;1"/></rect></clipPath>
+    <clipPath id="c2"><rect x="88" y="232" height="44" width="0"><animate attributeName="width" begin="8s" dur="16s" repeatCount="indefinite" values="0;334;334;0;0" keyTimes="0;0.075;0.200;0.237;1"/></rect></clipPath>
+    <clipPath id="c3"><rect x="88" y="232" height="44" width="0"><animate attributeName="width" begin="12s" dur="16s" repeatCount="indefinite" values="0;349;349;0;0" keyTimes="0;0.075;0.200;0.237;1"/></rect></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    .d1 { animation-delay: .1s } .d2 { animation-delay: .35s } .d3 { animation-delay: .6s } .d4 { animation-delay: .85s }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+    .spin { transform-origin: 960px 200px; animation: spin 30s linear infinite; }
+    .spinR { transform-origin: 960px 200px; animation: spin 20s linear infinite reverse; }
+    .spinS { transform-origin: 960px 200px; animation: spin 12s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    .pulse { transform-origin: 108px 72px; animation: pulse 2s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .7 } 100% { transform: scale(3); opacity: 0 } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .float { animation: float 6s ease-in-out infinite; }
+    @keyframes float { 50% { transform: translateY(-8px) } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+
+    <!-- aurora blobs -->
+    <circle cx="180" cy="80" r="260" fill="url(#g1)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;120 60;0 0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="320" r="300" fill="url(#g2)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-140 -40;0 0" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="420" r="240" fill="url(#g3)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;80 -60;0 0" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect width="1200" height="400" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <!-- status pill -->
+    <g class="rise d1">
+      <rect x="88" y="56" width="214" height="32" rx="16" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".12"/>
+      <circle cx="108" cy="72" r="5" fill="#34D399" class="pulse"/>
+      <circle cx="108" cy="72" r="5" fill="#34D399"/>
+      <text x="122" y="77" class="mono" font-size="14" fill="#CBD5E1">@CodewithSam16</text>
+    </g>
+
+    <!-- title -->
+    <g class="rise d2">
+      <text x="86" y="170" class="sans" font-size="68" font-weight="800" fill="#F8FAFC" letter-spacing="-1.5">Hi, I'm <tspan fill="url(#brand)">Samarth</tspan></text>
+    </g>
+
+    <!-- typing roles -->
+    <g class="rise d3">
+      <text x="88" y="264" class="mono" font-size="26" fill="#64748B">&gt;</text>
+      <g transform="translate(26 0)">
+        <g clip-path="url(#c0)"><text x="88" y="264" class="mono" font-size="26" fill="#E2E8F0" textLength="343" lengthAdjust="spacingAndGlyphs">Telegram Bot Developer</text></g>
+        <rect x="90" y="242" width="3" height="28" rx="1.5" fill="#22D3EE" opacity="0"><animate attributeName="x" begin="0s" dur="16s" repeatCount="indefinite" values="90;439;439;90;90" keyTimes="0;0.075;0.200;0.237;1"/><animate attributeName="opacity" begin="0s" dur="16s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.237;0.241;1"/></rect>
+        <g clip-path="url(#c1)"><text x="88" y="264" class="mono" font-size="26" fill="#E2E8F0" textLength="234" lengthAdjust="spacingAndGlyphs">Website Builder</text></g>
+        <rect x="90" y="242" width="3" height="28" rx="1.5" fill="#22D3EE" opacity="0"><animate attributeName="x" begin="4s" dur="16s" repeatCount="indefinite" values="90;330;330;90;90" keyTimes="0;0.075;0.200;0.237;1"/><animate attributeName="opacity" begin="4s" dur="16s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.237;0.241;1"/></rect>
+        <g clip-path="url(#c2)"><text x="88" y="264" class="mono" font-size="26" fill="#E2E8F0" textLength="328" lengthAdjust="spacingAndGlyphs">AI Automation Builder</text></g>
+        <rect x="90" y="242" width="3" height="28" rx="1.5" fill="#22D3EE" opacity="0"><animate attributeName="x" begin="8s" dur="16s" repeatCount="indefinite" values="90;424;424;90;90" keyTimes="0;0.075;0.200;0.237;1"/><animate attributeName="opacity" begin="8s" dur="16s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.237;0.241;1"/></rect>
+        <g clip-path="url(#c3)"><text x="88" y="264" class="mono" font-size="26" fill="#E2E8F0" textLength="343" lengthAdjust="spacingAndGlyphs">Founder of Zero Course</text></g>
+        <rect x="90" y="242" width="3" height="28" rx="1.5" fill="#22D3EE" opacity="0"><animate attributeName="x" begin="12s" dur="16s" repeatCount="indefinite" values="90;439;439;90;90" keyTimes="0;0.075;0.200;0.237;1"/><animate attributeName="opacity" begin="12s" dur="16s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.237;0.241;1"/></rect>
+      </g>
+    </g>
+
+    <g class="rise d4">
+      <text x="88" y="326" class="sans" font-size="18" fill="#94A3B8">I build Telegram bots, websites and AI automations for businesses.</text>
+    </g>
+
+    <!-- orbit system -->
+    <g class="float">
+      <circle cx="960" cy="200" r="150" stroke="#FFFFFF" stroke-opacity=".08"/>
+      <circle cx="960" cy="200" r="110" stroke="#FFFFFF" stroke-opacity=".1" stroke-dasharray="4 8"/>
+      <circle cx="960" cy="200" r="70" stroke="#FFFFFF" stroke-opacity=".12"/>
+
+      <g class="spin">
+        <circle cx="1110" cy="200" r="7" fill="#22D3EE"/>
+        <circle cx="1110" cy="200" r="16" fill="#22D3EE" fill-opacity=".18"/>
+        <circle cx="810" cy="200" r="4" fill="#F472B6"/>
+      </g>
+      <g class="spinR">
+        <circle cx="960" cy="90" r="6" fill="#A78BFA"/>
+        <circle cx="960" cy="90" r="14" fill="#A78BFA" fill-opacity=".18"/>
+        <circle cx="960" cy="310" r="3.5" fill="#34D399"/>
+      </g>
+      <g class="spinS">
+        <circle cx="1030" cy="200" r="4" fill="#F8FAFC"/>
+      </g>
+
+      <!-- core -->
+      <circle cx="960" cy="200" r="44" fill="#0B1022" stroke="url(#brand)" stroke-width="2"/>
+      <text x="960" y="210" text-anchor="middle" class="mono" font-size="26" font-weight="700" fill="url(#brand)">&lt;/&gt;</text>
+    </g>
+
+    <rect x=".5" y=".5" width="1199" height="399" rx="23.5" stroke="#FFFFFF" stroke-opacity=".08"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" fill="none">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset=".5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <path id="wave" d="M0 70 Q 150 30 300 70 T 600 70 T 900 70 T 1200 70 T 1500 70 T 1800 70 T 2100 70 T 2400 70 V140 H0Z"/>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Arial, sans-serif; }
+  </style>
+  <use href="#wave" fill="url(#w)" opacity=".18">
+    <animateTransform attributeName="transform" type="translate" values="0 10;-600 10" dur="9s" repeatCount="indefinite"/>
+  </use>
+  <use href="#wave" fill="url(#w)" opacity=".28">
+    <animateTransform attributeName="transform" type="translate" values="-600 28;0 28" dur="12s" repeatCount="indefinite"/>
+  </use>
+  <use href="#wave" fill="url(#w)" opacity=".45">
+    <animateTransform attributeName="transform" type="translate" values="0 46;-600 46" dur="7s" repeatCount="indefinite"/>
+  </use>
+  <text x="600" y="42" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">Thanks for visiting  —  let's build something great.</text>
+</svg>
